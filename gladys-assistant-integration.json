@@ -6,8 +6,8 @@
     "en": "RainMachine sprinkler controllers over their local HTTPS API: zones, programs, stops.",
     "fr": "Programmateurs d'arrosage RainMachine par leur API HTTPS locale : zones, programmes, arrêts."
   },
-  "version": "0.1.2",
-  "docker_image": "ghcr.io/lm1lc3n7/gladys-rainmachine:0.1.2",
+  "version": "0.1.3",
+  "docker_image": "ghcr.io/lm1lc3n7/gladys-rainmachine:0.1.3",
   "gladys_version": ">=5.1.0",
   "cover_image": "https://raw.githubusercontent.com/LM1LC3N7/gladys-rainmachine/main/cover.png",
   "categories": ["appliances"],

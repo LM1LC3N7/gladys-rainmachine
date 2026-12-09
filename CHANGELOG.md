@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Cover: the official logo of RainMachine (with its trademark notice)
@@ -58,6 +60,7 @@ the notes of the version's GitHub Release.
   "Stop all" let go by two reads of every zone dry when the programs cannot
   be read; the TLS fallback only on a TLS alert.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-rainmachine/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-rainmachine/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-rainmachine/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-rainmachine/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-rainmachine/releases/tag/v0.1.1
