@@ -66,3 +66,5 @@ under the same Apache License 2.0.
 `test/kit/` holds files of gladys-testkit (commit `f8f5301`), Apache License
 2.0, by the same author: fake servers, clocks and the test certificates
 (test keys only, never used outside the tests).
+
+RainMachine and its logo are trademarks of Green Electronics LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Green Electronics LLC.

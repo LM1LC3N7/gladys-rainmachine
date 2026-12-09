@@ -179,3 +179,5 @@ donne des mètres cubes). Compteur à vie, il passe par une **garde** :
 - Rien de secret n'est écrit dans `/data` ni dans les journaux.
 - L'application RainMachine, ses programmes et la météo peuvent aussi changer
   les zones : le dernier l'emporte.
+
+RainMachine et son logo sont des marques de Green Electronics LLC. Cette intégration est non officielle, sans lien avec Green Electronics LLC ni approuvée par Green Electronics LLC.

@@ -167,6 +167,7 @@ up to date at the end of every milestone.
   and starts stop before), `/data` unreadable in `trust` (the save of a
   first pin fails then), the watch of a late start set before the stop's
   byte (set again in every `beforeSend`).
+- Logo (2026-12-09): official, header of rainmachine.com (images/rainmachine-website-logo.png); terms (privacy/termsconditions.html) only carry the standard commercial-use clause on site content and marks, no brand rules; owner Green Electronics LLC read in the footer. The card hides the wifi symbol of the cover drawing only.
 
 ## Next patch
 

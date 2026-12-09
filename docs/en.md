@@ -166,3 +166,5 @@ counter, it goes through a **guard**:
 - Nothing secret is written to `/data` nor to the logs.
 - The RainMachine app, its schedules and the weather may change the zones too:
   the last one wins.
+
+RainMachine and its logo are trademarks of Green Electronics LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Green Electronics LLC.
